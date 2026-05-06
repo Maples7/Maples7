@@ -11,7 +11,9 @@
 #### 🚀 What I'm building
 
 - 📱 **[BeanLedger](https://apps.apple.com/app/beanledger/id6739036460)** — a clean, thoughtful personal finance app for iOS.
-- 🧪 Small open-source experiments — see the repos below.
+- 🛠 **[VibeChard](https://github.com/Maples7/VibeChard)** — `vch`, a Swift CLI that gives every AI agent its own isolated git worktree, `DerivedData`, and simulator clone, so Claude / Codex / Copilot / Cursor can build & test the same Xcode project in parallel without trampling each other.
+- 🧠 **[Apple-Dev-AI-Skills](https://github.com/Maples7/Apple-Dev-AI-Skills)** — an installable catalog of AI Skills for Apple-platform work: `.xcstrings` translation, App Store preview pipeline, Connect metadata, pre-commit review, commit messages, and more.
+- 🧪 Other small open-source experiments — see the repos below.
 
 #### 🔭 What I care about
 
@@ -26,7 +28,7 @@
 
 > Know-How is becoming cheap. Know-What and Know-Why are becoming priceless.
 
-I no longer write most of my code by hand — I pair with AI all day, every day. Taste, architecture, and judgment matter more than ever.
+I no longer write most of my code by hand — I pair with AI all day, every day. Taste, architecture, and judgment matter more than ever. I also build tooling for that workflow itself — see **VibeChard** and **Apple-Dev-AI-Skills** above.
 
 ---
 
